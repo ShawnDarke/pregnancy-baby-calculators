@@ -1,0 +1,35 @@
+{
+  "name": "pregnancy-baby-calculators",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript library for pregnancy due dates (LMP, conception, IVF Day-3/Day-5/Day-6, ultrasound), lunar-accurate Chinese gender chart, twin odds, mid-parental height, and eye/hair genetics teaching models.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://babymeetsyou.com/tools",
+  "keywords": [
+    "pregnancy",
+    "due-date-calculator",
+    "ivf-due-date",
+    "chinese-gender-predictor",
+    "lunar-calendar",
+    "eye-color-genetics",
+    "hair-color-genetics",
+    "mid-parental-height",
+    "twin-odds",
+    "typescript"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./due-date": "./src/due-date.ts",
+    "./chinese-gender": "./src/chinese-gender.ts",
+    "./eye-color": "./src/eye-color.ts",
+    "./hair-color": "./src/hair-color.ts",
+    "./height": "./src/height.ts",
+    "./twins": "./src/twins.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/calculators.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
